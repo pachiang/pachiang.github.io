@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策 · 靜靜分帳</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg: #F4F1EA; --text: #142A21; --soft: #56665D; --muted: #7A877F; --line: #DDD7CB; --brand: #1D5A42; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0F1713; --text: #EEF0E6; --soft: #A3B1A6; --muted: #8E9B92; --line: #2B3832; --brand: #9ED7A8; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 36px; }
+  header img { width: 40px; height: 40px; border-radius: 10px; }
+  header a { color: var(--text); text-decoration: none; font-weight: 700; }
+  nav { margin-left: auto; display: flex; gap: 14px; font-size: 14px; }
+  nav a { color: var(--soft); font-weight: 400; }
+  nav a[aria-current] { color: var(--brand); font-weight: 700; }
+  h1 { font-family: "Noto Serif TC", "Songti TC", serif; font-size: 32px; line-height: 1.3; margin: 0 0 4px; }
+  .updated { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+  .intro { color: var(--soft); }
+  h2 { font-size: 18px; margin: 36px 0 8px; }
+  ul { padding-left: 1.2em; margin: 8px 0; }
+  li { margin: 6px 0; }
+  a { color: var(--brand); }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  @media (max-width: 480px) { header { flex-wrap: wrap; } nav { margin-left: 0; width: 100%; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="icon.png" alt="">
+  <a href="index.html">靜靜分帳</a>
+  <nav><a href="support.html">協助與聯絡</a><a href="privacy.html" aria-current="page">隱私權政策</a><a href="terms.html">使用條款</a></nav>
+</header>
+<h1>隱私權政策</h1>
+<p class="updated">最後更新：2026年12月13日</p>
+<p class="intro">靜靜分帳（Stillfolio，以下稱「本 App」）是和朋友、旅伴記帳分攤的工具，由獨立開發者 Poan Chiang 的工作室 Patient Spider（以下稱「我們」）製作與營運。這份政策說明我們蒐集哪些資料、怎麼使用、和誰分享，以及你可以怎麼管理自己的資料。</p>
+<h2>我們蒐集的資料</h2>
+<ul><li>帳號：用 Google、Apple 或 LINE 登入時，該服務提供的帳號識別碼，以及它回傳的電子郵件（如有）；選「先試試看」時建立的匿名帳號識別碼。</li><li>Apple 授權權杖：以 Apple 登入或綁定 Apple 時，我們會保存 Apple 發給本 App 的授權權杖，只用於你刪除帳號或解除 Apple 綁定時向 Apple 撤銷授權。</li><li>個人檔案：你設定的顯示名稱與動物頭像。</li><li>帳本內容：帳本名稱、成員、帳目（品項、金額、幣別、日期、分類、備註、誰付款與怎麼分攤）、借款與還款紀錄，以及這些紀錄的修改歷史與動態。</li><li>收據照片（Plus）：你主動附上的照片，上傳前會先在手機上壓縮。</li><li>推播：你允許通知後，這台裝置的推播權杖（push token）。</li><li>訂閱：透過 App Store 訂閱 Plus 時，Apple 與 RevenueCat 提供的訂閱狀態。我們拿不到你的付款卡號。</li></ul>
+<p>我們不蒐集位置、通訊錄或廣告識別碼，App 內沒有廣告，也不追蹤你在其他 App 或網站的行為。</p>
+<h2>我們怎麼使用</h2>
+<ul><li>提供記帳、分攤、計算餘額與結清。</li><li>把帳本的變動同步給同一個帳本的成員，並以推播通知他們。</li><li>開通與確認 Plus 訂閱。</li><li>設定合理的使用上限，防止濫用；維護服務與排除問題。</li></ul>
+<h2>誰看得到你的資料</h2>
+<p>帳本內容只有該帳本的成員看得到；好友帳本只有你們兩人。你的顯示名稱與頭像，會顯示給和你在同一個帳本或已加為好友的人。</p>
+<p>我們不出售你的個人資料。為了提供服務，下列服務商會依我們的指示處理資料：</p>
+<ul><li>Supabase：資料庫、登入與檔案儲存。</li><li>Google、Apple、LINE：確認登入身分。</li><li>Expo、Apple 推播服務（APNs）與 Firebase 雲端通訊（FCM）：傳送推播與 App 更新。</li><li>RevenueCat 與 Apple App Store：處理訂閱。</li></ul>
+<h2>保存與刪除</h2>
+<p>帳號存在期間，我們會保存你的資料。你可以隨時在「我的 › 刪除帳號」刪除帳號（需要先結清所有帳本，並把你是唯一管理員的群組移交出去）。</p>
+<ul><li>刪除後，登入資料、個人檔案與推播權杖會刪除。</li><li>為了讓其他成員的帳仍然正確，共同帳本裡的金額、描述與收據會保留，你的名字改為「已刪除帳號」。</li><li>推播送出後即刪除；移除的收據約 7 天內清除檔案；永久刪除的帳本，相關收據檔一併清除。</li></ul>
+<p>刪除帳號不會取消訂閱，請到 App Store 的訂閱設定取消。</p>
+<h2>你的權利</h2>
+<p>依個人資料保護法，你可以查詢、閱覽、要求複製、補充或更正、停止蒐集處理利用，或刪除你的個人資料。顯示名稱、頭像與刪除帳號都可以直接在 App 裡完成；其他需求請和我們聯絡。</p>
+<h2>資料安全</h2>
+<p>傳輸全程加密（HTTPS）；資料庫以存取規則確保每個帳本只對它的成員開放；登入憑證存在裝置的安全儲存區。</p>
+<h2>兒童</h2>
+<p>本 App 不是為 13 歲以下的兒童設計，也不會刻意蒐集兒童的資料。</p>
+<h2>政策更新</h2>
+<p>更新時會修改本頁的「最後更新」日期；重大變更會在 App 內告知。</p>
+<h2>聯絡我們</h2>
+<p>有任何問題，請寫信到 stillfolio@patientspider.com。</p>
+<footer>© 2026 <a href="https://patientspider.com/">Patient Spider</a> · 靜靜分帳 Stillfolio</footer>
+</main>
+</body>
+</html>
